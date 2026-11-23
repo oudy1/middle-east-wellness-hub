@@ -89,3 +89,4 @@
 - [x] Footer Quick Links: Home, About, Resources, Services, Programs, Research, Recordings, Contact (EN/AR).
 - [x] Women's Health slides merged into its recording entry (duplicate PDF button removed).
 - [ ] Publishing needs user approval.
+- [x] Add Dr. Riham Al-Saadi to affiliated researchers (EN/AR, 5 links, searchable). Headshot pending from user.

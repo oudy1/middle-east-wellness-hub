@@ -6,12 +6,12 @@ import { searchSite } from "@/lib/siteSearch";
 import { CONTENT_STATUSES, hasArabic } from "@/lib/contentStatus";
 
 const NAMES = [
-  "Dr. Redab Al-Janaideh, PhD", "Jesus (Jesse) Chavarria, PhD", "Menna Komeiha", "Mahmoud El-Maklizi",
+  "Dr. Redab Al-Janaideh, PhD", "Dr. Riham Al-Saadi, Ph.D., MSW, RSW", "Jesus (Jesse) Chavarria, PhD", "Menna Komeiha", "Mahmoud El-Maklizi",
   "Dr. Delaney Glass", "Dr. Emine Fidan Elcioglu", "Dr. Rania Salem", "Dr. Ryan Persram", "Jason Chung, M.Sc.",
 ];
 
 describe("affiliated researchers list", () => {
-  it("holds the same nine researchers the Research page showed, in order", () => {
+  it("lists the ten approved researchers in order (Dr. Al-Saadi after Dr. Al-Janaideh)", () => {
     expect(RESEARCHERS.map((r) => r.name_en)).toEqual(NAMES);
   });
 
@@ -35,10 +35,25 @@ describe("affiliated researchers list", () => {
     ["Rania Salem", "en", "researcher-rania"],
     ["Persram", "en", "researcher-persram"],
     ["رداب", "ar", "researcher-redab"],
+    ["Riham Al-Saadi", "en", "researcher-riham"],
+    ["ريهام السعدي", "ar", "researcher-riham"],
   ] as const)("the chatbot finds %s", (q, lang, id) => {
     const top = searchKnowledge(q, lang, 3).map((r) => r.item);
     expect(top[0]?.id).toBe(id);
     expect(top[0]?.url).toBe("/research#researchers");
+  });
+
+  it("Dr. Al-Saadi appears once, with her five professional links, and is not on the team", () => {
+    const hits = ALL_RESEARCHERS.filter((r) => /Al-Saadi/.test(r.name_en));
+    expect(hits).toHaveLength(1);
+    expect(hits[0].links?.map((l) => l.href)).toEqual([
+      "https://www.uwindsor.ca/socialwork/592/r-al-saadi",
+      "https://www.linkedin.com/in/dr-riham-al-saadi-ph-d-7bb263a5/",
+      "https://www.transparency-therapy.ca/",
+      "https://www.instagram.com/transparency.therapy.dr.ra/",
+      "https://www.facebook.com/TransparencyTherapy/",
+    ]);
+    expect(TEAM_MEMBERS.some((m) => /Saadi/i.test(m.name))).toBe(false);
   });
 
   it("site search lists a researcher by name", () => {

@@ -98,6 +98,111 @@
     ]
   },
   {
+    "id": "riham",
+    "status": "published",
+    "name_en": "Dr. Riham Al-Saadi, Ph.D., MSW, RSW",
+    "name_ar": "الدكتورة ريهام السعدي",
+    "role_en": "Assistant Professor, Social Worker and Researcher",
+    "role_ar": "أستاذة مساعدة وأخصائية اجتماعية وباحثة",
+    "org_en": "School of Social Work, University of Windsor",
+    "org_ar": "كلية الخدمة الاجتماعية، جامعة وندسور",
+    "bio_en": "Dr. Riham Al-Saadi is a Palestinian Canadian researcher, educator, and registered social worker specializing in immigrant and refugee mental health, acculturation, equity, and culturally responsive care.",
+    "bio_ar": "الدكتورة ريهام السعدي أستاذة مساعدة في كلية الخدمة الاجتماعية بجامعة وندسور، وباحثة وأخصائية اجتماعية مسجلة من أصول فلسطينية كندية. تتخصص في الصحة النفسية للمهاجرين واللاجئين، والتكيّف الثقافي والاجتماعي، والإنصاف، والرعاية المراعية للثقافات المختلفة.",
+    "tags_en": [
+      "Refugee and Immigrant Mental Health",
+      "Acculturation and Settlement",
+      "Anti-Racism in Healthcare"
+    ],
+    "tags_ar": [
+      "الصحة النفسية للاجئين والمهاجرين",
+      "التكيّف الثقافي والاستقرار",
+      "مكافحة العنصرية في الرعاية الصحية"
+    ],
+    "links": [
+      {
+        "label_en": "University of Windsor Profile",
+        "label_ar": "الملف الشخصي في جامعة وندسور",
+        "href": "https://www.uwindsor.ca/socialwork/592/r-al-saadi"
+      },
+      {
+        "label_en": "LinkedIn",
+        "label_ar": "LinkedIn",
+        "href": "https://www.linkedin.com/in/dr-riham-al-saadi-ph-d-7bb263a5/"
+      },
+      {
+        "label_en": "Transparency Therapy",
+        "label_ar": "Transparency Therapy",
+        "href": "https://www.transparency-therapy.ca/"
+      },
+      {
+        "label_en": "Instagram",
+        "label_ar": "Instagram",
+        "href": "https://www.instagram.com/transparency.therapy.dr.ra/"
+      },
+      {
+        "label_en": "Facebook",
+        "label_ar": "Facebook",
+        "href": "https://www.facebook.com/TransparencyTherapy/"
+      }
+    ],
+    "accent": "healthPurple",
+    "icon": "brain",
+    "details": [
+      {
+        "type": "text",
+        "en": "She holds a BSc in Behaviour, Cognition, and Neuroscience, as well as master's and doctoral degrees in Social Work from the University of Windsor. Her doctoral research examined immigrant and refugee acculturation processes, informed by her personal and familial experiences of displacement and migration.",
+        "ar": "تحمل درجات أكاديمية في علم الأعصاب السلوكي والمعرفي والخدمة الاجتماعية، ولديها أكثر من عشر سنوات من الخبرة المهنية في تقديم الدعم النفسي للأفراد والعائلات."
+      },
+      {
+        "type": "text",
+        "en": "With over 10 years of clinical experience, she provides mental health support to individuals and families experiencing stress, anxiety, depression, migration-related distress, grief, and challenges associated with palliative care. Her academic and professional work emphasizes anti-racism, social justice, cultural humility, equity, diversity, inclusion, and decolonization.",
+        "ar": "تركز أبحاثها وممارساتها المهنية على مكافحة العنصرية، والعدالة الاجتماعية، ودعم اللاجئين والمهاجرين، والرعاية التلطيفية والتعامل مع الحزن والفقدان."
+      },
+      {
+        "type": "text",
+        "en": "🏛️ Professional Roles:",
+        "ar": "🏛️ الأدوار المهنية:"
+      },
+      {
+        "type": "list",
+        "en": [
+          "Assistant Professor, School of Social Work, University of Windsor",
+          "Founder and Social Worker, Transparency Therapy"
+        ],
+        "ar": [
+          "أستاذة مساعدة، كلية الخدمة الاجتماعية، جامعة وندسور",
+          "مؤسِّسة وأخصائية اجتماعية، Transparency Therapy"
+        ]
+      },
+      {
+        "type": "text",
+        "en": "🔬 Areas of Expertise:",
+        "ar": "🔬 مجالات الخبرة:"
+      },
+      {
+        "type": "chips",
+        "en": [
+          "Refugee and Immigrant Mental Health",
+          "Acculturation and Settlement",
+          "Anti-Racism in Healthcare",
+          "Equity, Diversity, Inclusion and Decolonization",
+          "Palliative Care and Grief Support",
+          "Cultural Humility and Culturally Responsive Care",
+          "Social Work and Community Wellbeing"
+        ],
+        "ar": [
+          "الصحة النفسية للاجئين والمهاجرين",
+          "التكيّف الثقافي والاستقرار",
+          "مكافحة العنصرية في الرعاية الصحية",
+          "الإنصاف والتنوع والشمول وإنهاء الاستعمار",
+          "الرعاية التلطيفية ودعم الحزن والفقدان",
+          "التواضع الثقافي والرعاية المراعية للثقافات",
+          "الخدمة الاجتماعية ورفاه المجتمع"
+        ]
+      }
+    ]
+  },
+  {
     "id": "chavarria",
     "status": "published",
     "name_en": "Jesus (Jesse) Chavarria, PhD",
