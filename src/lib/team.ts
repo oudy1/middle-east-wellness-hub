@@ -3,7 +3,7 @@
 import data from "../../content/team.json";
 import { normalizeText } from "./searchText";
 
-export type TeamId = "research" | "outreach" | "social-media-research" | "content-creation" | "events";
+export type TeamId = "research" | "outreach" | "social-media-research" | "content-creation" | "events" | "settlement" | "mentorship" | "grants";
 type Lang = "en" | "ar";
 
 export interface Team {

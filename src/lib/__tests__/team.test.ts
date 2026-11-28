@@ -9,13 +9,13 @@ const ROSTER = [
   "Mohammad Sururi", "Mousa Sururi", "Mumtaz Hajjo Alrifai", "Omair Bohio", "Saif Arabiat", "Sarah Durrani",
   "Sofia Sarwary", "Talia Deratani", "Yara Hassan", "Yasameen Ihsan", "Haneen Al Jayashy", "Zohra Ahmadzai",
   "Barekah Vistro", "Anum Mudassar", "Abdullah Al-Azzawi", "Tala Seifi", "Fatima Sharif-Zada", "Hanin Gamour",
-  "Zeina Issa", "Housam Alamour", "Mohammad Almhissen", "Leen Dahlan",
+  "Zeina Issa", "Housam Alamour", "Mohammad Almhissen", "Leen Dahlan", "Farah Elzoeiby", "Joud Akrat", "Christina Zhao",
 ];
 const names = (list: { name: string }[]) => list.map((m) => m.name).sort();
 
 describe("public SHAMS team", () => {
-  it("is exactly the 28 approved people, each once", () => {
-    expect(TEAM_MEMBERS).toHaveLength(28);
+  it("is exactly the 31 approved people, each once", () => {
+    expect(TEAM_MEMBERS).toHaveLength(31);
     expect(names(TEAM_MEMBERS)).toEqual([...ROSTER].sort());
   });
 
@@ -24,7 +24,9 @@ describe("public SHAMS team", () => {
     expect(titles).toEqual({
       "Mahmoud Noweir": "Founder, SHAMS",
       "Sofia Sarwary": "Project Manager",
-      "Yasameen Ihsan": "Mentorship Program Lead",
+      "Yasameen Ihsan": "Mentorship Team Lead",
+      "Mumtaz Hajjo Alrifai": "Settlement Project Lead",
+      "Omair Bohio": "Grants Team Lead",
       "Mousa Sururi": "Research Team Lead",
       "Saif Arabiat": "Outreach Team Lead",
       "Marta Mhanna": "Social Media Research Team Lead",
@@ -49,12 +51,15 @@ describe("public SHAMS team", () => {
       ["Marta Mhanna", "Hasan Sheather", "Mohammad Sururi", "Karim Salhab", "Leen Dahlan"].sort()
     );
     expect(names(filterTeam("content-creation", ""))).toEqual(
-      ["Zeina Issa", "Mariam Ihab Abdallah", "Yara Hassan", "Marta Mhanna", "Hasan Sheather", "Mohammad Sururi", "Karim Salhab", "Anum Mudassar", "Mohammad Almhissen"].sort()
+      ["Zeina Issa", "Mariam Ihab Abdallah", "Yara Hassan", "Marta Mhanna", "Hasan Sheather", "Mohammad Sururi", "Karim Salhab", "Anum Mudassar", "Mohammad Almhissen", "Farah Elzoeiby", "Joud Akrat"].sort()
     );
     expect(names(filterTeam("events", ""))).toEqual(
       ["Haneen Al Jayashy", "Adeeb Mokamel", "Mumtaz Hajjo Alrifai", "Yara Hassan", "Mohammad Almhissen", "Leen Dahlan"].sort()
     );
     expect(filterTeam("events", "")[0].name).toBe("Haneen Al Jayashy");
+    expect(filterTeam("settlement", "").map((m) => m.name)).toEqual(["Mumtaz Hajjo Alrifai", "Barekah Vistro", "Zohra Ahmadzai"]);
+    expect(filterTeam("mentorship", "").map((m) => m.name)).toEqual(["Yasameen Ihsan", "Anum Mudassar", "Talia Deratani"]);
+    expect(filterTeam("grants", "").map((m) => m.name)).toEqual(["Omair Bohio", "Christina Zhao"]);
   });
 
   it("shows Hasan Sheather once with all four teams", () => {
@@ -74,7 +79,7 @@ describe("public SHAMS team", () => {
   });
 
   it("no longer lists former members", () => {
-    for (const former of ["Amr Al Masri", "Darah Freije", "Alanoud", "Lodi Sinanios", "Riad Sankari"]) {
+    for (const former of ["Amr Al Masri", "Darah Freije", "Alanoud", "Emaish", "Lodi Sinanios", "Riad Sankari"]) {
       expect(filterTeam("all", former)).toHaveLength(0);
     }
   });
