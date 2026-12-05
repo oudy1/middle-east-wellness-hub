@@ -1,5 +1,41 @@
 [
   {
+    "id": "ottawa-takeover-2027-01-16",
+    "kind": "networking",
+    "status": "published",
+    "dateIso": "2027-01-16",
+    "startUtc": "20270116T220000Z",
+    "endUtc": "20270117T010000Z",
+    "en": {
+      "title": "SHAMS Presents: Ottawa Takeover",
+      "subtitle": "MENA in Healthcare Networking Night",
+      "tagline": "A Night Shift to Remember",
+      "date": "Saturday, January 16, 2027",
+      "time": "5:00 PM to 8:00 PM Ottawa time (EST)",
+      "place": "Cello Events, 2465 St. Laurent Blvd, Ottawa, ON",
+      "summary": "Join SHAMS for a welcoming evening bringing together Middle Eastern and North African voices across healthcare to share experiences, foster friendships, and celebrate the heritage and connections that unite us.",
+      "description": "Project SHAMS is hosting a special networking evening in Ottawa for healthcare professionals, students, and members of MENA societies and their allies. Come together for a memorable night of connection, culture, and meaningful conversation.",
+      "expectations": ["Networking across healthcare professions", "Celebration of MENA heritage", "Planned live oud performance", "Interactive activities and great company", "Meaningful personal and professional connections"],
+      "audience": "Everyone is welcome."
+    },
+    "ar": {
+      "title": "شمس تقدّم: ملتقى أوتاوا",
+      "subtitle": "أمسية تعارف وتواصل لأبناء الشرق الأوسط وشمال أفريقيا في مجال الرعاية الصحية",
+      "tagline": "مناوبة ليلية لا تُنسى",
+      "date": "السبت 16 يناير 2027",
+      "time": "من 5:00 إلى 8:00 مساءً بتوقيت أوتاوا (التوقيت الشرقي)",
+      "place": "سيلو إيفنتس (Cello Events)، 2465 شارع سان لوران، أوتاوا، أونتاريو",
+      "summary": "انضموا إلى شمس في أمسية تجمع أصواتًا من الشرق الأوسط وشمال أفريقيا من مختلف تخصصات الرعاية الصحية، لتبادل الخبرات وبناء صداقات والاحتفاء بالتراث والروابط التي تجمعنا.",
+      "description": "ينظّم مشروع شمس أمسية خاصة في أوتاوا تجمع العاملين في الرعاية الصحية والطلاب وأفراد مجتمعات الشرق الأوسط وشمال أفريقيا وأصدقاءهم. نلتقي لقضاء ليلة مميّزة من التواصل والثقافة والحوارات الهادفة.",
+      "expectations": ["تعارف وتواصل بين مختلف مهن الرعاية الصحية", "الاحتفاء بتراث الشرق الأوسط وشمال أفريقيا", "فقرة عزف حيّ على العود ضمن البرنامج المخطّط", "أنشطة تفاعلية وصحبة طيبة", "بناء علاقات شخصية ومهنية هادفة"],
+      "audience": "الجميع مرحّب بهم."
+    },
+    "posters": ["ottawa-takeover", "ottawa-night-shift"],
+    "registrationUrl": "https://www.zeffy.com/en-CA/ticketing/ottawa-healthcare-networking-event",
+    "detailsPath": "/",
+    "heldConfirmed": false
+  },
+  {
     "id": "know-your-rights-2026-10-21",
     "kind": "webinar",
     "status": "published",

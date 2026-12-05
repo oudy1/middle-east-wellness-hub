@@ -90,3 +90,7 @@
 - [x] Women's Health slides merged into its recording entry (duplicate PDF button removed).
 - [ ] Publishing needs user approval.
 - [x] Add Dr. Riham Al-Saadi to affiliated researchers (EN/AR, 5 links, searchable). Headshot pending from user.
+
+## Ottawa event brief (Dec 5)
+- [x] Add one bilingual Ottawa spotlight near the homepage top, with both supplied posters, enlarged views, event details and the exact Zeffy link.
+- [x] Verify dates, registration expiry, phone/desktop EN/AR display and poster interaction. Preview only; Zeffy blocks automated access, so ticket checkout itself is unverified.

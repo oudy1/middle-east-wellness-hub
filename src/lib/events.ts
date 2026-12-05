@@ -19,6 +19,8 @@ import kyrAr from "@/assets/know-your-rights-ar.webp.asset.json";
 import mhcPoster from "@/assets/mhc-poster.png.asset.json";
 import newcomerEn from "@/assets/newcomer-workshop-poster-en.webp.asset.json";
 import newcomerAr from "@/assets/newcomer-workshop-poster-ar.webp.asset.json";
+import ottawaPoster from "@/assets/ottawa-takeover.webp.asset.json";
+import ottawaNightShift from "@/assets/ottawa-night-shift.webp.asset.json";
 
 export type Lang = "en" | "ar";
 
@@ -27,11 +29,17 @@ export interface EventText {
   date: string;
   time?: string;
   place: string;
+  subtitle?: string;
+  tagline?: string;
+  summary?: string;
+  description?: string;
+  expectations?: string[];
+  audience?: string;
 }
 
 export interface EventRecord {
   id: string;
-  kind: "webinar" | "workshop" | "convention";
+  kind: "webinar" | "workshop" | "convention" | "networking";
   status: ContentStatus;
   dateIso: string;
   startUtc?: string;
@@ -53,6 +61,8 @@ export const POSTERS: Record<string, { url: string; lang: Lang | "both" }> = {
   "mhc-poster": { url: mhcPoster.url, lang: "en" },
   "newcomer-workshop-en": { url: newcomerEn.url, lang: "en" },
   "newcomer-workshop-ar": { url: newcomerAr.url, lang: "ar" },
+  "ottawa-takeover": { url: ottawaPoster.url, lang: "en" },
+  "ottawa-night-shift": { url: ottawaNightShift.url, lang: "en" },
 };
 
 export const EVENTS = eventsData as EventRecord[];

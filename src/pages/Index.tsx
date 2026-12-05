@@ -12,6 +12,7 @@ import UpcomingEventFeature from "@/components/UpcomingEventFeature";
 import NewcomerWorkshopFeature from "@/components/NewcomerWorkshopFeature";
 import PastWebinarFeature from "@/components/PastWebinarFeature";
 import ScrollProgress from "@/components/home/ScrollProgress";
+import OttawaEventFeature from "@/components/OttawaEventFeature";
 const HelpBentoGrid = lazy(() => import("@/components/home/HelpBentoGrid"));
 const JourneySection = lazy(() => import("@/components/home/JourneySection"));
 const LearnWithShams = lazy(() => import("@/components/home/LearnWithShams"));
@@ -79,8 +80,7 @@ const Index = () => {
         {/* Hero stays eager — it contains LCP */}
         <ScrollProgress />
         <HeroSection ref={heroRef} />
-
-
+        <OttawaEventFeature />
         <NewcomerWorkshopFeature />
         <UpcomingEventFeature />
         <Suspense fallback={<SectionFallback />}>
