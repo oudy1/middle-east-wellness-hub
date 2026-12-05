@@ -19,6 +19,7 @@ export type Database = {
           created_at: string
           email: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -34,6 +35,7 @@ export type Database = {
           created_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           user_id: string
@@ -53,6 +55,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -79,6 +82,7 @@ export type Database = {
           id: string
           role: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -112,6 +116,7 @@ export type Database = {
           session_id: string | null
           vote: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           faq_id: string
@@ -146,6 +151,7 @@ export type Database = {
           province: string | null
           topic: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           conversation_id?: string | null
@@ -198,6 +204,7 @@ export type Database = {
           old_status: string | null
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           changed_at?: string
@@ -233,6 +240,7 @@ export type Database = {
           updated_at: string
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           applicant_notes?: string | null
           reverify_reason?: string | null
@@ -282,6 +290,7 @@ export type Database = {
           virtual_available: boolean | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           accepting_new_patients?: boolean | null
           address?: string | null
@@ -359,6 +368,7 @@ export type Database = {
           study_website: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deadline?: string | null
@@ -419,6 +429,7 @@ export type Database = {
           submitted_by_email: string | null
           submitted_by_name: string | null
         }
+        ComputedFields: never
         Insert: {
           city: string
           contact_info?: string | null
@@ -457,6 +468,7 @@ export type Database = {
           question: string
           status: string | null
         }
+        ComputedFields: never
         Insert: {
           conversation_id?: string | null
           created_at?: string
@@ -493,6 +505,7 @@ export type Database = {
           topic: string
           votes: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -519,6 +532,7 @@ export type Database = {
           name: string
           topic: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -548,11 +562,12 @@ export type Database = {
           topic: string | null
           total_votes: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
-      is_app_admin: { Args: never; Returns: boolean }
+      is_app_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       [_ in never]: never
